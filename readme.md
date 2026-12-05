@@ -233,3 +233,7 @@ pytesseract.pytesseract.tesseract_cmd = r'Your_path_here'
 ## | Team
 
 - [Lucas Gomes Leria](https://www.linkedin.com/in/lucasleria/) - Fullstack Developer
+
+---
+
+If this project helps you, you can support it with a coffee: [buymeacoffee.com/lucasleria](https://buymeacoffee.com/lucasleria)
